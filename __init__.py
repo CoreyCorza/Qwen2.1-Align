@@ -1,3 +1,7 @@
 from .qwen_align import NODE_CLASS_MAPPINGS, NODE_DISPLAY_NAME_MAPPINGS
+from .qwen_align_v2 import NODE_CLASS_MAPPINGS as _v2_classes, NODE_DISPLAY_NAME_MAPPINGS as _v2_names
+
+NODE_CLASS_MAPPINGS.update(_v2_classes)
+NODE_DISPLAY_NAME_MAPPINGS.update(_v2_names)
 
 __all__ = ["NODE_CLASS_MAPPINGS", "NODE_DISPLAY_NAME_MAPPINGS"]
