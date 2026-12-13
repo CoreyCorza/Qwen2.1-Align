@@ -4,7 +4,7 @@ ComfyUI/custom_nodes
 `git clone https://github.com/CoreyCorza/Qwen2.1-Align.git`  
 
 
-Eliminate Qwen2.1 (and other editing models) pixel shift/drift.    
+Eliminates Qwen2.1 (and other editing models) pixel shift/drift.    
 Uses OpenCV SIFT feature matching and RANSAC to estimate transform correction.     
 
 ## Nodes
