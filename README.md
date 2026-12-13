@@ -10,7 +10,7 @@ Uses OpenCV SIFT feature matching and RANSAC to estimate transform correction.
 ## Nodes
 
 - **Qwen2.1 Align**: the original alignment node. Outputs the aligned edit and a report.
-- **Qwen2.1 Align v2**: aligns the edit, then restores unchanged pixels from the original with a feathered change mask and optional shade matching. Its `edited_image` input is above `original_image`, and it has one image output. The mask input forces selected areas to keep the edit. If feature matching is unreliable, v2 returns the resized edit without compositing.
+- **Qwen2.1 Align v2**: aligns the edit, then restores unchanged pixels from the original with a feathered change mask and optional shade matching. The mask input forces selected areas to keep the edit. If feature matching is unreliable, v2 returns the resized edit without compositing.
 
 Both nodes are under `Qwen2.1/image`. v2 accepts RGB or RGBA images and outputs RGB at the original resolution. `change_threshold`, `blur`, `feather`, and `shade_match` use the same defaults as Ideogram 4.6 Snapback. ComfyUI supplies PyTorch, SciPy, and Kornia; install the packages in `requirements.txt` into ComfyUI's Python environment if needed.
 
